@@ -1,0 +1,39 @@
+{
+  "word_sha256": "f1e185d78c7af26d9570ac93f6475cd08b78fa58195c7cdeebf61c8dda216d93",
+  "scope": "Table 8 values checked against saved A/B observations and journal; does not independently verify real-time host identities",
+  "trials": [
+    {
+      "trial": 1,
+      "path": "f6_network_drop01",
+      "matches_word_and_records": true,
+      "record_sha256": {
+        "network_drop.json": "e4f2549558cb963178284fa3ceb73835ecdead81e9e0b9cfc22f4ab05276d7a2",
+        "recovery/journal.json": "a74cd9ff396b882b4bab31ca6c226cfd2c4a259f0562f5bd29ea65225b2c9c03",
+        "recovery/failure_observation.json": "fd091db75c6e2cb5b5f93260de02fb3ac834cfb3898fa98bc32dc8492f05a7d2",
+        "recovery/recovery_observation.json": "df2ea1e8b2f8d40b3a766cce87d7bfcac3f324016dd4087f9ad2f466a173c8d7"
+      }
+    },
+    {
+      "trial": 2,
+      "path": "f6_network_drop02_retry1",
+      "matches_word_and_records": true,
+      "record_sha256": {
+        "network_drop.json": "adb6119e0073980ffe11db78adf846cd9d4ef039949c9182a89408707467df53",
+        "recovery/journal.json": "4fb7262188a66e887c25067bd42311b6f579824a9bbd620bfc337d9559726947",
+        "recovery/failure_observation.json": "42590ac3b8906bbb95ed9366a31988505bfd46fe5efbf988b653bdabf0b71560",
+        "recovery/recovery_observation.json": "4a315dd299cf7e7722014ff7a75dcd3be1dd1e67088bc601abf20b601fdabbd9"
+      }
+    },
+    {
+      "trial": 3,
+      "path": "f6_network_drop03",
+      "matches_word_and_records": true,
+      "record_sha256": {
+        "network_drop.json": "bf42ae67497d151b06cea94d605ae564ac3ff50fa99768a83942a37d0803d6fc",
+        "recovery/journal.json": "08e97949d08fb3dd116e7151aa69f75a906447e9bf59a82f9097ca472e21d471",
+        "recovery/failure_observation.json": "e38bc0e1118feb92c41c641f05fa8f0babbe4d862924a822ce1a4851ffb7adda",
+        "recovery/recovery_observation.json": "5f462e06ccf2c513ebc93f69aa1deda7577c73ce91223963216ee75a95912ad5"
+      }
+    }
+  ]
+}

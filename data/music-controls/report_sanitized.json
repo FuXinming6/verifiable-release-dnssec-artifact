@@ -1,0 +1,182 @@
+{
+  "scope": "independently generated software-key fixtures on one A host; MuSiC DNSKEY step versus VR evidence check; not full publication comparison",
+  "runs": [
+    {
+      "run": 1,
+      "commands": [
+        {
+          "name": "fixture",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "healthy_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_vr",
+          "returncode": 0
+        }
+      ],
+      "observed": {
+        "candidate_hash": "2cdc9a37e2e3dfc44809b57eb49a9d3047ac0f199e28c6b54252cf286b365d39",
+        "healthy_state": "dnskeys-synced",
+        "fault_state": "dnskeys-synced",
+        "fault_before_has_rrsig": false,
+        "fault_after_has_rrsig": false,
+        "vr_candidate_accepted": false,
+        "vr_errors": [
+          "signer-B RRset www.ms.lab.test./A lacks a valid assigned signature ()"
+        ]
+      },
+      "public_hashes": {
+        "run-01-music-sync-result.json": "6489f95b9f7feea8a0af08ea2956eafba6893266b1a0757334445c3b5840b5ac",
+        "run-01-music-fault-result.json": "e966e38f40dd7829d0e827a564f0c29cfc42b98a3ac1df55c0520422ba3f6c48",
+        "run-01-vr-fault-result.json": "b6217863da719951d2de99c4d527dd0a6e992c364f956876a95390f4d5e5e11c",
+        "run-01-fault-zone-b": "4b6533f207fa7e28dcf5312a9f83678725b55b3a95e78e6f16841c1941415fce",
+        "run-01-public-fixture.json": "e796cff55d5f868a150cba8e868430c111f4e0582472f98745ac7c72ab53da06",
+        "run-01-public-parent.zone": "a84a370e74085550b88af74e88ccfeedca2eb8eb622d5301c84806c16e206346",
+        "run-01-public-authority.der": "8ac102ed493fbb069eb6480f0e03dfb200b62daffc865b19147bc3e3c2e423ed",
+        "run-01-public-zone-a": "082ecb3b9e768d0830c81c0bcc900a1d2beb6e512399ad3c5c231a97c99189fb",
+        "run-01-public-zone-b": "c783bc410738ee2bee6394b0bb4f763dfd92e894e00370f8d62bb8851bbf5366"
+      }
+    },
+    {
+      "run": 2,
+      "commands": [
+        {
+          "name": "fixture",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "healthy_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_vr",
+          "returncode": 0
+        }
+      ],
+      "observed": {
+        "candidate_hash": "409c36a1da58eaf5e0f3ec6eb29edd8c005ae2726e98754acd680f59f916b7d6",
+        "healthy_state": "dnskeys-synced",
+        "fault_state": "dnskeys-synced",
+        "fault_before_has_rrsig": false,
+        "fault_after_has_rrsig": false,
+        "vr_candidate_accepted": false,
+        "vr_errors": [
+          "signer-B RRset www.ms.lab.test./A lacks a valid assigned signature ()"
+        ]
+      },
+      "public_hashes": {
+        "run-02-music-sync-result.json": "f10c272fa7e7037f9a2ce5202a569bd053b9e73a7430b865fea91c0e99478989",
+        "run-02-music-fault-result.json": "bef0dc4a05f255713f027e3fd47c0642cd610b980337042fe29708fff83fd993",
+        "run-02-vr-fault-result.json": "4208cb87b8294d818e65d214ca5ce0222b9f8b13b16c25166077c18b8dbf37c6",
+        "run-02-fault-zone-b": "9bc655598b637d4251a1876ad0c304c13daa3a089f801b691f050fe687f5c35f",
+        "run-02-public-fixture.json": "f4be5fc54eb244a4f02cb24a58e92c68c252147f2a07ad2ee7023c24792b2bac",
+        "run-02-public-parent.zone": "adba4121b374f563c7b5bfd999223ef91a9a9769fb165f8eaf99c8a9943e5eb0",
+        "run-02-public-authority.der": "3e515ef8f64966e14c60ea26301e461ff70bd8e7aff045fa0916a2924ae319cc",
+        "run-02-public-zone-a": "56c1c655eea8c591993e46aee05682beabf427d2dcc22b41c570ee45059ed504",
+        "run-02-public-zone-b": "789e4c36a8d4132ef036e36e601eab5680ac34fca126b6a18b4f363129d2d92d"
+      }
+    },
+    {
+      "run": 3,
+      "commands": [
+        {
+          "name": "fixture",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "activate_test_key",
+          "returncode": 0
+        },
+        {
+          "name": "healthy_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_music",
+          "returncode": 0
+        },
+        {
+          "name": "fault_vr",
+          "returncode": 0
+        }
+      ],
+      "observed": {
+        "candidate_hash": "0dc10c72ffc3894d49a6935f0a859a590f960dff15ea605fdb77a62db28d4aa6",
+        "healthy_state": "dnskeys-synced",
+        "fault_state": "dnskeys-synced",
+        "fault_before_has_rrsig": false,
+        "fault_after_has_rrsig": false,
+        "vr_candidate_accepted": false,
+        "vr_errors": [
+          "signer-B RRset www.ms.lab.test./A lacks a valid assigned signature ()"
+        ]
+      },
+      "public_hashes": {
+        "run-03-music-sync-result.json": "9faa63f1a56df3e98df32cb9377817e289940a1f0de204ba00122140c2da72fc",
+        "run-03-music-fault-result.json": "eaee4835f1375b971f0e2fdefbafe242a2cec5a1689e5b67d4f762aeae5e2bb0",
+        "run-03-vr-fault-result.json": "fbd1e215f9f1359f46e033328b10be825773d7fb0878418208d5d7f4b9d39422",
+        "run-03-fault-zone-b": "11efd0779a47b0494423024e98cd22ed5896a0b89f8ebdd6f36272a25a27ad5f",
+        "run-03-public-fixture.json": "bc1a812673818d99cba940f9ed2d024a9faa16603a760cca0110845a8925671a",
+        "run-03-public-parent.zone": "638d5fb90a76005089f9454b1d591f5610ecfecbd34f7cbf5ecdf583b598520f",
+        "run-03-public-authority.der": "e388530bdbb85b06b61d17fe181dad025b389e4cb4d5a26c948d54a8a82f892b",
+        "run-03-public-zone-a": "75ceba222df96393e05658d4cbf774f08320e382a664369ad61e6bbe4da21c4e",
+        "run-03-public-zone-b": "6cbaa0adf3dcf818763d8ec49c174d7cfa43323d4fb67e9d61d58bdb38f0fc44"
+      }
+    }
+  ]
+}

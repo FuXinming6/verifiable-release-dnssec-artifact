@@ -1,0 +1,159 @@
+{
+  "candidate_hash": "2cdc9a37e2e3dfc44809b57eb49a9d3047ac0f199e28c6b54252cf286b365d39",
+  "scope": "matched initial files, software-key local baseline, one MuSiC FSM step",
+  "input_hashes": {
+    "A": "082ecb3b9e768d0830c81c0bcc900a1d2beb6e512399ad3c5c231a97c99189fb",
+    "B": "c783bc410738ee2bee6394b0bb4f763dfd92e894e00370f8d62bb8851bbf5366"
+  },
+  "injected_fault": "1",
+  "fault_zone_b_sha256": "4b6533f207fa7e28dcf5312a9f83678725b55b3a95e78e6f16841c1941415fce",
+  "before": {
+    "A": {
+      "count": 2,
+      "records": [
+        "256 3 8 AwEAAb8FkHOdlBV8t+/f0/fHtn7LjARa HErunGkfrZXZQrInX3DKv3Fi/l/a/7pz EhSbwrqcm0JP3OioipCLhsxgobjzdOM9 VJbm3HhJnuR/hjz+EtJCnjA1IRs2v5/2 pk/ihEnGM281q/V+M6kI8uylzmrX9Bo+ 4m0VQndDlD8rLUwhnloXp93+8dekm4T7 G8RjwdhmHLT3l7MvPNNIsgefa1r+MFUK M+V3qUgnL3A9hLUJZASTSjGN/BqqBlw0 8JXiLBDIgEyFNyV6pKVXVQKlYwKewphE qg7OelDAbhzLwmf0obLRMyKeZfqQj58I sW3yI4svYCudcU9A/efdR7BLQgM=",
+        "257 3 8 AwEAAZv2pnHt7Ign22QpytxokOGzYW3S AeMkaYlrCuu/9mmMH5NZsS3icAx98rlR aSZIYdXikvWEFpFTiC4xmUZU3pTUeQtt XYdWfOswY0P9WcZuyQNhalmFBIY9GBLl PhoyraLRpZOUiWA02tWFM+TXlEb67kr8 7pSc6xNvahVTEYsjTS7snJioJUgmrGCK pUr1RtYwZckD5msoG81aSLtEhlIRxtEF 8FugoUMvdltIKSnByUtBj5Ssne4gDvCy 8MkZQlZS1dsOR7QTm47M2OXFbNQQhdTy 110zO4V286vL/ewlCzgscOYGd2c6ktWK Pa673nHznZ3lzt4hRgcUO+zcMFs="
+      ],
+      "signature_valid": true
+    },
+    "B": {
+      "count": 2,
+      "records": [
+        "256 3 8 AwEAAZoZ2GJ9t23FtH9TEwyXS+SbEEvP 4IObXuMypUKoYhin0p4GE5ITfwKQ51kZ 03KfLgsXXjRcgC25cmEzrSExwzwtOE2N g6f/WwbiOaBxWCJQBeIwFwCIMz3bxJ67 D5ij9HCTHuKp/qKEPnAD7kA8xnLM5K5Y f5p1cRBwqYArYf/bG9HE/ZMh1PWIYA1q 0G/nimAc94ZPuqgsM6FC+bjUUNVsm89S lIqv9opItfQ7N50rfZrU3lgz6aRqH8+O 87zhQsghn4rYr6MTZlAM+GmUz9v02RVy 125G8KDq0JZEgVSXIrd3c/HEM1HcjMWu 3311Lgj9M/iL6aFABtBMfPYL/20=",
+        "257 3 8 AwEAAY4GIMspJ2XJb2MD+TGXeRDrjC7P SE2DvVY+x+DsMS8b2owFHn0SQ4tN2o4u pfmg/dZJngHi6zhao0Q4uk0DF2jEAVk3 58Aoniz8Aj9pk7G9L7m3bwVU5JanN+p8 ZMusxAus6XO3fIN0qdMDFB4SJ0OJA7E4 QcVj+sC7yVRLZ1OsOjuvNFmZlyJcBvhk 0OeeXymUKFwNVrK+nRsQFV8fIzi+c5Zp d1nQrxJWwOm22oXKR5qxf+hQOAVsPS/G Wxu5XJ4/EkuoQSAT2xyH7ahijoiFBBeh Ep4AcXgRyx4wj2oYTDjWQNKIhglSNR2L cc7wiMzyo6+FUkQ/ptxy27a/QQM="
+      ],
+      "signature_valid": true
+    }
+  },
+  "fault_before_has_a_rrsig": false,
+  "step": {
+    "Time": "2026-11-14T18:58:22.664794231+08:00",
+    "Status": 0,
+    "Client": "127.0.0.1:33332",
+    "Error": false,
+    "ErrorMsg": "",
+    "Msg": "Zone ms.lab.test. transitioned from 'signers-unsynced' to 'dnskeys-synced'",
+    "Zones": {
+      "ms.lab.test.": {
+        "Name": "ms.lab.test.",
+        "Exists": true,
+        "State": "dnskeys-synced",
+        "Statestamp": "2026-11-14T10:58:22Z",
+        "NextState": {
+          "cds-added": true
+        },
+        "StopReason": "",
+        "FSMMode": "manual",
+        "FSMStatus": "",
+        "FSM": "add-signer",
+        "FSMSigner": "all",
+        "SGroup": null,
+        "SGname": "fresh-group",
+        "MusicDB": null,
+        "ZskState": "",
+        "ZoneType": "normal",
+        "CSYNC": null
+      }
+    },
+    "RRsets": null,
+    "RRset": null
+  },
+  "after": {
+    "A": {
+      "count": 4,
+      "records": [
+        "256 3 8 AwEAAZoZ2GJ9t23FtH9TEwyXS+SbEEvP 4IObXuMypUKoYhin0p4GE5ITfwKQ51kZ 03KfLgsXXjRcgC25cmEzrSExwzwtOE2N g6f/WwbiOaBxWCJQBeIwFwCIMz3bxJ67 D5ij9HCTHuKp/qKEPnAD7kA8xnLM5K5Y f5p1cRBwqYArYf/bG9HE/ZMh1PWIYA1q 0G/nimAc94ZPuqgsM6FC+bjUUNVsm89S lIqv9opItfQ7N50rfZrU3lgz6aRqH8+O 87zhQsghn4rYr6MTZlAM+GmUz9v02RVy 125G8KDq0JZEgVSXIrd3c/HEM1HcjMWu 3311Lgj9M/iL6aFABtBMfPYL/20=",
+        "256 3 8 AwEAAb8FkHOdlBV8t+/f0/fHtn7LjARa HErunGkfrZXZQrInX3DKv3Fi/l/a/7pz EhSbwrqcm0JP3OioipCLhsxgobjzdOM9 VJbm3HhJnuR/hjz+EtJCnjA1IRs2v5/2 pk/ihEnGM281q/V+M6kI8uylzmrX9Bo+ 4m0VQndDlD8rLUwhnloXp93+8dekm4T7 G8RjwdhmHLT3l7MvPNNIsgefa1r+MFUK M+V3qUgnL3A9hLUJZASTSjGN/BqqBlw0 8JXiLBDIgEyFNyV6pKVXVQKlYwKewphE qg7OelDAbhzLwmf0obLRMyKeZfqQj58I sW3yI4svYCudcU9A/efdR7BLQgM=",
+        "257 3 8 AwEAAY4GIMspJ2XJb2MD+TGXeRDrjC7P SE2DvVY+x+DsMS8b2owFHn0SQ4tN2o4u pfmg/dZJngHi6zhao0Q4uk0DF2jEAVk3 58Aoniz8Aj9pk7G9L7m3bwVU5JanN+p8 ZMusxAus6XO3fIN0qdMDFB4SJ0OJA7E4 QcVj+sC7yVRLZ1OsOjuvNFmZlyJcBvhk 0OeeXymUKFwNVrK+nRsQFV8fIzi+c5Zp d1nQrxJWwOm22oXKR5qxf+hQOAVsPS/G Wxu5XJ4/EkuoQSAT2xyH7ahijoiFBBeh Ep4AcXgRyx4wj2oYTDjWQNKIhglSNR2L cc7wiMzyo6+FUkQ/ptxy27a/QQM=",
+        "257 3 8 AwEAAZv2pnHt7Ign22QpytxokOGzYW3S AeMkaYlrCuu/9mmMH5NZsS3icAx98rlR aSZIYdXikvWEFpFTiC4xmUZU3pTUeQtt XYdWfOswY0P9WcZuyQNhalmFBIY9GBLl PhoyraLRpZOUiWA02tWFM+TXlEb67kr8 7pSc6xNvahVTEYsjTS7snJioJUgmrGCK pUr1RtYwZckD5msoG81aSLtEhlIRxtEF 8FugoUMvdltIKSnByUtBj5Ssne4gDvCy 8MkZQlZS1dsOR7QTm47M2OXFbNQQhdTy 110zO4V286vL/ewlCzgscOYGd2c6ktWK Pa673nHznZ3lzt4hRgcUO+zcMFs="
+      ],
+      "signature_valid": true
+    },
+    "B": {
+      "count": 4,
+      "records": [
+        "256 3 8 AwEAAZoZ2GJ9t23FtH9TEwyXS+SbEEvP 4IObXuMypUKoYhin0p4GE5ITfwKQ51kZ 03KfLgsXXjRcgC25cmEzrSExwzwtOE2N g6f/WwbiOaBxWCJQBeIwFwCIMz3bxJ67 D5ij9HCTHuKp/qKEPnAD7kA8xnLM5K5Y f5p1cRBwqYArYf/bG9HE/ZMh1PWIYA1q 0G/nimAc94ZPuqgsM6FC+bjUUNVsm89S lIqv9opItfQ7N50rfZrU3lgz6aRqH8+O 87zhQsghn4rYr6MTZlAM+GmUz9v02RVy 125G8KDq0JZEgVSXIrd3c/HEM1HcjMWu 3311Lgj9M/iL6aFABtBMfPYL/20=",
+        "256 3 8 AwEAAb8FkHOdlBV8t+/f0/fHtn7LjARa HErunGkfrZXZQrInX3DKv3Fi/l/a/7pz EhSbwrqcm0JP3OioipCLhsxgobjzdOM9 VJbm3HhJnuR/hjz+EtJCnjA1IRs2v5/2 pk/ihEnGM281q/V+M6kI8uylzmrX9Bo+ 4m0VQndDlD8rLUwhnloXp93+8dekm4T7 G8RjwdhmHLT3l7MvPNNIsgefa1r+MFUK M+V3qUgnL3A9hLUJZASTSjGN/BqqBlw0 8JXiLBDIgEyFNyV6pKVXVQKlYwKewphE qg7OelDAbhzLwmf0obLRMyKeZfqQj58I sW3yI4svYCudcU9A/efdR7BLQgM=",
+        "257 3 8 AwEAAY4GIMspJ2XJb2MD+TGXeRDrjC7P SE2DvVY+x+DsMS8b2owFHn0SQ4tN2o4u pfmg/dZJngHi6zhao0Q4uk0DF2jEAVk3 58Aoniz8Aj9pk7G9L7m3bwVU5JanN+p8 ZMusxAus6XO3fIN0qdMDFB4SJ0OJA7E4 QcVj+sC7yVRLZ1OsOjuvNFmZlyJcBvhk 0OeeXymUKFwNVrK+nRsQFV8fIzi+c5Zp d1nQrxJWwOm22oXKR5qxf+hQOAVsPS/G Wxu5XJ4/EkuoQSAT2xyH7ahijoiFBBeh Ep4AcXgRyx4wj2oYTDjWQNKIhglSNR2L cc7wiMzyo6+FUkQ/ptxy27a/QQM=",
+        "257 3 8 AwEAAZv2pnHt7Ign22QpytxokOGzYW3S AeMkaYlrCuu/9mmMH5NZsS3icAx98rlR aSZIYdXikvWEFpFTiC4xmUZU3pTUeQtt XYdWfOswY0P9WcZuyQNhalmFBIY9GBLl PhoyraLRpZOUiWA02tWFM+TXlEb67kr8 7pSc6xNvahVTEYsjTS7snJioJUgmrGCK pUr1RtYwZckD5msoG81aSLtEhlIRxtEF 8FugoUMvdltIKSnByUtBj5Ssne4gDvCy 8MkZQlZS1dsOR7QTm47M2OXFbNQQhdTy 110zO4V286vL/ewlCzgscOYGd2c6ktWK Pa673nHznZ3lzt4hRgcUO+zcMFs="
+      ],
+      "signature_valid": true
+    }
+  },
+  "fault_after_has_a_rrsig": false,
+  "fault_after_answer": [
+    "www.ms.lab.test. 300 IN A 192.0.2.77"
+  ],
+  "status_after": {
+    "Time": "2026-11-14T18:58:22.687026122+08:00",
+    "Status": 0,
+    "Client": "127.0.0.1:33338",
+    "Error": false,
+    "ErrorMsg": "",
+    "Msg": "",
+    "Zones": {
+      "ms.lab.test.": {
+        "Name": "ms.lab.test.",
+        "Exists": false,
+        "State": "dnskeys-synced",
+        "Statestamp": "2026-11-14T10:58:22Z",
+        "NextState": {
+          "cds-added": true
+        },
+        "StopReason": "",
+        "FSMMode": "",
+        "FSMStatus": "",
+        "FSM": "add-signer",
+        "FSMSigner": "",
+        "SGroup": {
+          "Name": "fresh-group",
+          "Locked": false,
+          "SignerMap": {
+            "fresh-A": {
+              "Name": "fresh-A",
+              "Exists": true,
+              "Method": "ddns",
+              "UseTcp": true,
+              "UseTSIG": true,
+              "Address": "127.0.0.1",
+              "Port": "15474",
+              "SignerGroup": "",
+              "SignerGroups": [
+                "fresh-group"
+              ],
+              "DB": null
+            },
+            "fresh-B": {
+              "Name": "fresh-B",
+              "Exists": true,
+              "Method": "ddns",
+              "UseTcp": true,
+              "UseTSIG": true,
+              "Address": "127.0.0.1",
+              "Port": "15475",
+              "SignerGroup": "",
+              "SignerGroups": [
+                "fresh-group"
+              ],
+              "DB": null
+            }
+          },
+          "CurrentProcess": "",
+          "PendingRemoval": "",
+          "PendingAddition": "",
+          "NumZones": 1,
+          "NumProcessZones": 1,
+          "State": "",
+          "DB": null
+        },
+        "SGname": "fresh-group",
+        "MusicDB": null,
+        "ZskState": "",
+        "ZoneType": "",
+        "CSYNC": null
+      }
+    },
+    "RRsets": null,
+    "RRset": null
+  }
+}

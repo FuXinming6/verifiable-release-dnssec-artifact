@@ -1,0 +1,64 @@
+{
+  "word_sha256": "f1e185d78c7af26d9570ac93f6475cd08b78fa58195c7cdeebf61c8dda216d93",
+  "source_sha256": "7b678eefe49e6686507164b1a05e68934c39544bb8271e94228bb1628b18f035",
+  "scope": "Table 6 against stored per-run benchmark data; does not rerun cryptography or establish production performance",
+  "rows": [
+    {
+      "rrsets": 1000,
+      "repetitions": 30,
+      "expected": [
+        "1,000",
+        "538 KB",
+        "0.0514 s",
+        "19,471/s",
+        "24.5 KB"
+      ],
+      "observed": [
+        "1,000",
+        "538 KB",
+        "0.0514 s",
+        "19,471/s",
+        "24.5 KB"
+      ],
+      "matches": true
+    },
+    {
+      "rrsets": 10000,
+      "repetitions": 5,
+      "expected": [
+        "10,000",
+        "5.38 MB",
+        "0.5061 s",
+        "19,760/s",
+        "24.6 KB"
+      ],
+      "observed": [
+        "10,000",
+        "5.38 MB",
+        "0.5061 s",
+        "19,760/s",
+        "24.6 KB"
+      ],
+      "matches": true
+    },
+    {
+      "rrsets": 100000,
+      "repetitions": 5,
+      "expected": [
+        "100,000",
+        "53.8 MB",
+        "5.1202 s",
+        "19,531/s",
+        "24.6 KB"
+      ],
+      "observed": [
+        "100,000",
+        "53.8 MB",
+        "5.1202 s",
+        "19,531/s",
+        "24.6 KB"
+      ],
+      "matches": true
+    }
+  ]
+}

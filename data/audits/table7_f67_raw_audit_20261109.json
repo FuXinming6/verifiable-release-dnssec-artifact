@@ -1,0 +1,16 @@
+{
+  "source_sha256": "80d31d0805fda2d35b06f6a809c4d46ffad7ca081564c7f478b298152c5f8cfc",
+  "word_sha256": "f1e185d78c7af26d9570ac93f6475cd08b78fa58195c7cdeebf61c8dda216d93",
+  "scope": "Saved local authority, resolver and reconciliation records; no runtime re-execution",
+  "results": {
+    "F6": {
+      "runs": 5,
+      "all_matching": true
+    },
+    "F7": {
+      "runs": 5,
+      "all_matching": true
+    }
+  },
+  "note": "F7 recovery records no reinstall or reload steps; Figure 4 visual label Reload process remains ambiguous and its caption clarifies it."
+}

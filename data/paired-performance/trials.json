@@ -1,0 +1,822 @@
+[
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 53.245081,
+    "vr_gate_ms": 40.791372,
+    "local_commit_ms": 7.147364,
+    "authority_install_load_ms": 12.234011,
+    "total_ms": 113.417828,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.547127,
+      "challenge_and_binding_ms": 12.345534,
+      "receipt_sign_ms": 1.857098,
+      "gate_recheck_ms": 19.031864,
+      "gate_total_ms": 40.781623,
+      "candidate_hash": "d5ea9db07f3aab12cbd2e2ec072140857ee0aa2a85c01fbb59add60bf2aa7766",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 1,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 52.341039,
+    "vr_gate_ms": 0.000698,
+    "local_commit_ms": 7.340951,
+    "authority_install_load_ms": 12.932892,
+    "total_ms": 72.61558,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 1,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 53.30178,
+    "vr_gate_ms": 33.789627,
+    "local_commit_ms": 9.186106,
+    "authority_install_load_ms": 12.350828,
+    "total_ms": 108.628341,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.521248,
+      "challenge_and_binding_ms": 7.938922,
+      "receipt_sign_ms": 0.932244,
+      "gate_recheck_ms": 17.386314,
+      "gate_total_ms": 33.778728,
+      "candidate_hash": "ac9594dbc6e46eb69e446ae09ba74c06469c89d22a5d7e907b1f6a7368b1d2cb",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 2,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 99.459716,
+    "vr_gate_ms": 0.000665,
+    "local_commit_ms": 7.216013,
+    "authority_install_load_ms": 12.852854,
+    "total_ms": 119.529248,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 2,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 56.064474,
+    "vr_gate_ms": 38.219848,
+    "local_commit_ms": 8.495591,
+    "authority_install_load_ms": 12.747297,
+    "total_ms": 115.52721,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 8.609823,
+      "challenge_and_binding_ms": 8.329906,
+      "receipt_sign_ms": 1.148115,
+      "gate_recheck_ms": 20.122879,
+      "gate_total_ms": 38.210723,
+      "candidate_hash": "a75e7919af77bbb0efd07f5d4465f460f3e32b62bc64bff17638d425d21143a0",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 3,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 58.303188,
+    "vr_gate_ms": 0.000668,
+    "local_commit_ms": 6.597348,
+    "authority_install_load_ms": 12.007296,
+    "total_ms": 76.9085,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 3,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 57.773677,
+    "vr_gate_ms": 0.00101,
+    "local_commit_ms": 9.84202,
+    "authority_install_load_ms": 12.318905,
+    "total_ms": 79.935612,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 4,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 73.231219,
+    "vr_gate_ms": 35.25826,
+    "local_commit_ms": 7.338943,
+    "authority_install_load_ms": 12.046675,
+    "total_ms": 127.875097,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.386731,
+      "challenge_and_binding_ms": 8.695033,
+      "receipt_sign_ms": 0.928866,
+      "gate_recheck_ms": 18.238887,
+      "gate_total_ms": 35.249517,
+      "candidate_hash": "76e31f2c190c532a5ebcc3ca9363b19235ef85a2a8b888969610987e6ce78ced",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 4,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 45.43295,
+    "vr_gate_ms": 34.7583,
+    "local_commit_ms": 7.965288,
+    "authority_install_load_ms": 11.514758,
+    "total_ms": 99.671296,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.228945,
+      "challenge_and_binding_ms": 8.353529,
+      "receipt_sign_ms": 1.025783,
+      "gate_recheck_ms": 18.140952,
+      "gate_total_ms": 34.749209,
+      "candidate_hash": "85957c89455793fd60c0b80a57b4e56ecca94b7f9a697f9034a9f0988b4f5b60",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 5,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 55.957181,
+    "vr_gate_ms": 0.000888,
+    "local_commit_ms": 7.148545,
+    "authority_install_load_ms": 12.017342,
+    "total_ms": 75.123956,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 5,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 41.991926,
+    "vr_gate_ms": 0.000787,
+    "local_commit_ms": 5.31872,
+    "authority_install_load_ms": 12.209374,
+    "total_ms": 59.520807,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 6,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 69.071958,
+    "vr_gate_ms": 36.044383,
+    "local_commit_ms": 6.148797,
+    "authority_install_load_ms": 11.979136,
+    "total_ms": 123.244274,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.28872,
+      "challenge_and_binding_ms": 8.55495,
+      "receipt_sign_ms": 1.025381,
+      "gate_recheck_ms": 19.165983,
+      "gate_total_ms": 36.035034,
+      "candidate_hash": "0f342b432525e61811e17cb596216be4814044f40e5ba0a53bbf1c125d14ca56",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 6,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 61.638374,
+    "vr_gate_ms": 36.821901,
+    "local_commit_ms": 9.474327,
+    "authority_install_load_ms": 12.353182,
+    "total_ms": 120.287784,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.696599,
+      "challenge_and_binding_ms": 9.140135,
+      "receipt_sign_ms": 0.962361,
+      "gate_recheck_ms": 19.013674,
+      "gate_total_ms": 36.812769,
+      "candidate_hash": "59fc7ef8463690f54eb5bb01dd072c844649f91e7e6b43f56484b257c15fbd4a",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 7,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 46.263585,
+    "vr_gate_ms": 0.001212,
+    "local_commit_ms": 7.108909,
+    "authority_install_load_ms": 12.388303,
+    "total_ms": 65.762009,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 7,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 68.307559,
+    "vr_gate_ms": 33.888005,
+    "local_commit_ms": 7.343558,
+    "authority_install_load_ms": 12.666717,
+    "total_ms": 122.205839,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.397879,
+      "challenge_and_binding_ms": 7.876575,
+      "receipt_sign_ms": 0.922749,
+      "gate_recheck_ms": 17.681136,
+      "gate_total_ms": 33.878339,
+      "candidate_hash": "e90a5753f33a8867fce6742a98ee1876cf17d8c499fed6477ab72c66596de94c",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 8,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 48.701807,
+    "vr_gate_ms": 0.000778,
+    "local_commit_ms": 7.228222,
+    "authority_install_load_ms": 12.531963,
+    "total_ms": 68.46277,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 8,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 57.650531,
+    "vr_gate_ms": 35.419005,
+    "local_commit_ms": 8.302555,
+    "authority_install_load_ms": 12.737966,
+    "total_ms": 114.110057,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.258003,
+      "challenge_and_binding_ms": 8.22759,
+      "receipt_sign_ms": 0.986665,
+      "gate_recheck_ms": 18.937418,
+      "gate_total_ms": 35.409676,
+      "candidate_hash": "667160624148240a8a36e5c1bde290ab5c99225bdecef5fe27123e22df9f6bf8",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 9,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 38.845757,
+    "vr_gate_ms": 0.000985,
+    "local_commit_ms": 6.772933,
+    "authority_install_load_ms": 12.524144,
+    "total_ms": 58.143819,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 9,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 98.076896,
+    "vr_gate_ms": 35.297917,
+    "local_commit_ms": 10.003619,
+    "authority_install_load_ms": 12.553741,
+    "total_ms": 155.932173,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.771068,
+      "challenge_and_binding_ms": 8.28671,
+      "receipt_sign_ms": 0.904408,
+      "gate_recheck_ms": 18.325869,
+      "gate_total_ms": 35.288055,
+      "candidate_hash": "035e7f9d4079491f6230afa907358ae451ff1c328249e45069ba3a1b015f5542",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 10,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 37.741316,
+    "vr_gate_ms": 0.000736,
+    "local_commit_ms": 6.800719,
+    "authority_install_load_ms": 12.870779,
+    "total_ms": 57.41355,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 10,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 58.475818,
+    "vr_gate_ms": 0.000565,
+    "local_commit_ms": 6.583498,
+    "authority_install_load_ms": 12.412294,
+    "total_ms": 77.472175,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 11,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 50.885727,
+    "vr_gate_ms": 34.400861,
+    "local_commit_ms": 7.700095,
+    "authority_install_load_ms": 13.166596,
+    "total_ms": 106.153279,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.044007,
+      "challenge_and_binding_ms": 8.070212,
+      "receipt_sign_ms": 0.922154,
+      "gate_recheck_ms": 18.354874,
+      "gate_total_ms": 34.391247,
+      "candidate_hash": "fd440aea42d7e4871805274b68b1a759af6d13bb32b1152ca598342ae39355d5",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 11,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 67.126534,
+    "vr_gate_ms": 34.182631,
+    "local_commit_ms": 7.138566,
+    "authority_install_load_ms": 12.143035,
+    "total_ms": 120.590766,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.294288,
+      "challenge_and_binding_ms": 8.262964,
+      "receipt_sign_ms": 0.964956,
+      "gate_recheck_ms": 17.619312,
+      "gate_total_ms": 34.14152,
+      "candidate_hash": "23855d7dba77c792c5d5b584a22f960b0d6e3c6b8dd7685fbc260f42dbeb5b97",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 12,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 52.999294,
+    "vr_gate_ms": 0.000778,
+    "local_commit_ms": 5.728081,
+    "authority_install_load_ms": 12.277887,
+    "total_ms": 71.00604,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 12,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 61.057475,
+    "vr_gate_ms": 34.627757,
+    "local_commit_ms": 7.416243,
+    "authority_install_load_ms": 11.977634,
+    "total_ms": 115.079109,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.199833,
+      "challenge_and_binding_ms": 8.308299,
+      "receipt_sign_ms": 0.980878,
+      "gate_recheck_ms": 18.128903,
+      "gate_total_ms": 34.617913,
+      "candidate_hash": "2ea000ac2abd7c86ce642677f943a372718b0acb8520d3addd1db0a809679e81",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 13,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 61.987474,
+    "vr_gate_ms": 0.00058,
+    "local_commit_ms": 6.693057,
+    "authority_install_load_ms": 11.745926,
+    "total_ms": 80.427037,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 13,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 77.752459,
+    "vr_gate_ms": 0.000402,
+    "local_commit_ms": 6.73403,
+    "authority_install_load_ms": 11.976635,
+    "total_ms": 96.463526,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 14,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 43.162744,
+    "vr_gate_ms": 36.138083,
+    "local_commit_ms": 5.994793,
+    "authority_install_load_ms": 11.976813,
+    "total_ms": 97.272433,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 6.981122,
+      "challenge_and_binding_ms": 8.560307,
+      "receipt_sign_ms": 0.934271,
+      "gate_recheck_ms": 19.65095,
+      "gate_total_ms": 36.12665,
+      "candidate_hash": "c53678fb14b2fbfe4348a53ae2425e676fa449d8438963765a1a4136c171306f",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 14,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 63.778649,
+    "vr_gate_ms": 34.39056,
+    "local_commit_ms": 7.805971,
+    "authority_install_load_ms": 12.63218,
+    "total_ms": 118.60736,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.057849,
+      "challenge_and_binding_ms": 8.511096,
+      "receipt_sign_ms": 0.906426,
+      "gate_recheck_ms": 17.907714,
+      "gate_total_ms": 34.383085,
+      "candidate_hash": "37e506c5c0820ce35ec5ab7ea6318acf4bc908bd2d7e6fdb0bf2176be54a698e",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 15,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 57.516349,
+    "vr_gate_ms": 0.000907,
+    "local_commit_ms": 8.349429,
+    "authority_install_load_ms": 12.869752,
+    "total_ms": 78.736437,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 15,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 87.180685,
+    "vr_gate_ms": 0.000864,
+    "local_commit_ms": 7.948516,
+    "authority_install_load_ms": 12.031439,
+    "total_ms": 107.161504,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 16,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 49.51714,
+    "vr_gate_ms": 34.870585,
+    "local_commit_ms": 6.891266,
+    "authority_install_load_ms": 12.492333,
+    "total_ms": 103.771324,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.083952,
+      "challenge_and_binding_ms": 8.008163,
+      "receipt_sign_ms": 0.948894,
+      "gate_recheck_ms": 18.818997,
+      "gate_total_ms": 34.860006,
+      "candidate_hash": "c1cb8b1a4d49769779d9dc26e943be747fc4e54a271708471aca3625235d86c0",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 16,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 42.58679,
+    "vr_gate_ms": 0.000985,
+    "local_commit_ms": 6.239345,
+    "authority_install_load_ms": 12.310393,
+    "total_ms": 61.137513,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 17,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 48.507743,
+    "vr_gate_ms": 36.107023,
+    "local_commit_ms": 7.825634,
+    "authority_install_load_ms": 12.103244,
+    "total_ms": 104.543644,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.304909,
+      "challenge_and_binding_ms": 8.735472,
+      "receipt_sign_ms": 1.04413,
+      "gate_recheck_ms": 19.013129,
+      "gate_total_ms": 36.09764,
+      "candidate_hash": "5010f5c96ce62f1c8a4bbe685ac433f5b1467dc68ba096d9ca76ea468b2f16be",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 17,
+    "order": 2
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 59.576412,
+    "vr_gate_ms": 35.450942,
+    "local_commit_ms": 7.789156,
+    "authority_install_load_ms": 11.981482,
+    "total_ms": 114.797992,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.333513,
+      "challenge_and_binding_ms": 7.766739,
+      "receipt_sign_ms": 1.059964,
+      "gate_recheck_ms": 19.279861,
+      "gate_total_ms": 35.440077,
+      "candidate_hash": "331d58aecaed57034eb568e5c222d32697f2a30b8bbec66f6252598c8b3211a3",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 18,
+    "order": 1
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 58.861622,
+    "vr_gate_ms": 0.00068,
+    "local_commit_ms": 6.256072,
+    "authority_install_load_ms": 11.668526,
+    "total_ms": 76.7869,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 18,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 95.003934,
+    "vr_gate_ms": 0.000696,
+    "local_commit_ms": 10.176897,
+    "authority_install_load_ms": 11.939314,
+    "total_ms": 117.120841,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 19,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 65.453012,
+    "vr_gate_ms": 35.805612,
+    "local_commit_ms": 7.964264,
+    "authority_install_load_ms": 12.061597,
+    "total_ms": 121.284485,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.220858,
+      "challenge_and_binding_ms": 8.357893,
+      "receipt_sign_ms": 1.018223,
+      "gate_recheck_ms": 19.198656,
+      "gate_total_ms": 35.79563,
+      "candidate_hash": "1c4b3ef1cf5cccdd872868c6db686572e9989133b2788920512a9de08c3781ea",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 19,
+    "order": 2
+  },
+  {
+    "arm": "baseline",
+    "baseline_checks_ms": 57.718273,
+    "vr_gate_ms": 0.001053,
+    "local_commit_ms": 5.84428,
+    "authority_install_load_ms": 12.074784,
+    "total_ms": 75.63839,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": null,
+    "pair": 20,
+    "order": 1
+  },
+  {
+    "arm": "vr",
+    "baseline_checks_ms": 47.105063,
+    "vr_gate_ms": 34.805037,
+    "local_commit_ms": 5.884732,
+    "authority_install_load_ms": 12.229006,
+    "total_ms": 100.023838,
+    "answers": {
+      "A": "192.0.2.21",
+      "B": "192.0.2.21"
+    },
+    "gate": {
+      "rrset_ms": 7.066426,
+      "challenge_and_binding_ms": 8.026302,
+      "receipt_sign_ms": 1.139028,
+      "gate_recheck_ms": 18.563415,
+      "gate_total_ms": 34.795171,
+      "candidate_hash": "43efe8ba53f89398353143ccbcfcc74f9e4b020a1b38df8d485d16a2c0d2d5be",
+      "witness_counts": {
+        "A": 10,
+        "B": 10
+      }
+    },
+    "pair": 20,
+    "order": 2
+  }
+]

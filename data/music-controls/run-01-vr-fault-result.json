@@ -1,0 +1,13 @@
+{
+  "original_candidate_hash": "2cdc9a37e2e3dfc44809b57eb49a9d3047ac0f199e28c6b54252cf286b365d39",
+  "fault_candidate_hash": "a8aec72cfe70dce9057a1fbfd190b9c0ecdcd62730f1084d3ef1679285cb945e",
+  "fault_zone_b_sha256": "4b6533f207fa7e28dcf5312a9f83678725b55b3a95e78e6f16841c1941415fce",
+  "result": {
+    "accepted": false,
+    "stage": "candidate",
+    "errors": [
+      "signer-B RRset www.ms.lab.test./A lacks a valid assigned signature ()"
+    ]
+  },
+  "limitation": "old challenges and receipts bind the original candidate; full fault release was not attempted"
+}

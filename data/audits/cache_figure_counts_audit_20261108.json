@@ -1,0 +1,85 @@
+{
+  "scope": "recomputed classifications from archived JSON, controls_passed as recorded; no fresh experiment",
+  "rows": [
+    {
+      "archive": "nonroot_evidence_20261105.tar.gz",
+      "archive_sha256": "db74ef538ab95b67beb6e9be1b692293b7ee6bba5cf526ab443b02275c8dff91",
+      "stem": "live_b_switch_v2_",
+      "count": 20,
+      "classification": {
+        "servfail": 17,
+        "inconclusive": 3
+      },
+      "members": [
+        "live_b_switch_v2_01.json",
+        "live_b_switch_v2_02.json",
+        "live_b_switch_v2_03.json",
+        "live_b_switch_v2_04.json",
+        "live_b_switch_v2_05.json",
+        "live_b_switch_v2_06.json",
+        "live_b_switch_v2_07.json",
+        "live_b_switch_v2_08.json",
+        "live_b_switch_v2_09.json",
+        "live_b_switch_v2_10.json",
+        "live_b_switch_v2_11.json",
+        "live_b_switch_v2_12.json",
+        "live_b_switch_v2_13.json",
+        "live_b_switch_v2_14.json",
+        "live_b_switch_v2_15.json",
+        "live_b_switch_v2_16.json",
+        "live_b_switch_v2_17.json",
+        "live_b_switch_v2_18.json",
+        "live_b_switch_v2_19.json",
+        "live_b_switch_v2_20.json"
+      ]
+    },
+    {
+      "archive": "nonroot_reverse_cache_evidence_20261105.tar.gz",
+      "archive_sha256": "4195af4abfbae8b5736259283aee9ac67d04242c2d4e833d10bcbd5d0f96efb0",
+      "stem": "live_b_to_a_",
+      "count": 5,
+      "classification": {
+        "servfail": 5
+      },
+      "members": [
+        "live_b_to_a_01.json",
+        "live_b_to_a_02.json",
+        "live_b_to_a_03.json",
+        "live_b_to_a_04.json",
+        "live_b_to_a_05.json"
+      ]
+    },
+    {
+      "archive": "shared_dnskey_dualhost_20261105.tar.gz",
+      "archive_sha256": "527a3e20f926af59a294f41bf7f91632c25e3faca301ed4f65d62644329c25d6",
+      "stem": "shared_dnskey_live_forward_",
+      "count": 5,
+      "classification": {
+        "validated": 5
+      },
+      "members": [
+        "runs/shared_dnskey_live_forward_01.json",
+        "runs/shared_dnskey_live_forward_02.json",
+        "runs/shared_dnskey_live_forward_03.json",
+        "runs/shared_dnskey_live_forward_04.json",
+        "runs/shared_dnskey_live_forward_05.json"
+      ]
+    },
+    {
+      "archive": "shared_dnskey_dualhost_20261105.tar.gz",
+      "archive_sha256": "527a3e20f926af59a294f41bf7f91632c25e3faca301ed4f65d62644329c25d6",
+      "stem": "shared_dnskey_live_reverse_",
+      "count": 5,
+      "classification": {
+        "validated": 5
+      },
+      "members": [
+        "runs/shared_dnskey_live_reverse_01.json",
+        "runs/shared_dnskey_live_reverse_02.json",
+        "runs/shared_dnskey_live_reverse_03.json",
+        "runs/shared_dnskey_live_reverse_04.json",
+        "runs/shared_dnskey_live_reverse_05.json"
+      ]
+    }
+  ]
+}

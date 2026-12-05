@@ -1,0 +1,111 @@
+{
+  "summarized_at_utc": "2026-11-14T09:04:24.527133+00:00",
+  "scope": "single WSL2 host; two software signers; signed local parent fixture; no live parent or resolver; local state store followed by sequential two Knot authorities; process startup and fixture/key provisioning excluded; baseline is DNSSEC verification, not equivalent VR safety policy; state-store commit accepts previously checked result",
+  "arms": {
+    "baseline": {
+      "baseline_checks_ms": {
+        "n": 20,
+        "median_ms": 57.617311,
+        "p95_nearest_rank_ms": 95.003934,
+        "min_ms": 37.741316,
+        "max_ms": 99.459716
+      },
+      "vr_gate_ms": {
+        "n": 20,
+        "median_ms": 0.000778,
+        "p95_nearest_rank_ms": 0.001053,
+        "min_ms": 0.000402,
+        "max_ms": 0.001212
+      },
+      "local_commit_ms": {
+        "n": 20,
+        "median_ms": 6.786826,
+        "p95_nearest_rank_ms": 9.84202,
+        "min_ms": 5.31872,
+        "max_ms": 10.176897
+      },
+      "authority_install_load_ms": {
+        "n": 20,
+        "median_ms": 12.294139999999999,
+        "p95_nearest_rank_ms": 12.870779,
+        "min_ms": 11.668526,
+        "max_ms": 12.932892
+      },
+      "total_ms": {
+        "n": 20,
+        "median_ms": 76.21264500000001,
+        "p95_nearest_rank_ms": 117.120841,
+        "min_ms": 57.41355,
+        "max_ms": 119.529248
+      }
+    },
+    "vr": {
+      "baseline_checks_ms": {
+        "n": 20,
+        "median_ms": 58.6134715,
+        "p95_nearest_rank_ms": 73.231219,
+        "min_ms": 43.162744,
+        "max_ms": 98.076896
+      },
+      "vr_gate_ms": {
+        "n": 20,
+        "median_ms": 35.278088499999996,
+        "p95_nearest_rank_ms": 38.219848,
+        "min_ms": 33.789627,
+        "max_ms": 40.791372
+      },
+      "local_commit_ms": {
+        "n": 20,
+        "median_ms": 7.7446255,
+        "p95_nearest_rank_ms": 9.474327,
+        "min_ms": 5.884732,
+        "max_ms": 10.003619
+      },
+      "authority_install_load_ms": {
+        "n": 20,
+        "median_ms": 12.2315085,
+        "p95_nearest_rank_ms": 12.747297,
+        "min_ms": 11.514758,
+        "max_ms": 13.166596
+      },
+      "total_ms": {
+        "n": 20,
+        "median_ms": 114.93855049999999,
+        "p95_nearest_rank_ms": 127.875097,
+        "min_ms": 97.272433,
+        "max_ms": 155.932173
+      }
+    }
+  },
+  "paired_total_difference_ms": {
+    "n": 20,
+    "median_ms": 39.2448165,
+    "p95_nearest_rank_ms": 63.72346700000001,
+    "min_ms": -10.90090699999999,
+    "max_ms": 98.518623
+  },
+  "validation": {
+    "complete_pairs": 20,
+    "both_authorities_returned_signed_expected_answer": true,
+    "candidate_and_parent_hashes_match_metadata": true
+  },
+  "environment": {
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "logical_cpus": 28,
+    "dnspython": "2.6.1",
+    "cryptography": "41.0.7",
+    "knot": "knotd, Knot DNS 3.6.2",
+    "bind": "dnssec-verify 9.18.39-0ubuntu0.24.04.9-Ubuntu"
+  },
+  "source_sha256": {
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/experiments/overhead_paired_runner_20261113.py": "ec694793f482cf9647493cba39d19ccf4703439ee6f93f09ca2a09c1b7e9e172",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/experiments/overhead_full_gate_20261113.py": "1ddb18987fde6a84b322c4be6a55414cd528916e60f36187756540c458079f9d",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/experiments/run_live_zone_receipt_gate.py": "f7e7f89cefed4c4d7ba2ceefe2662706019fbcf0319d9a86d83f56b4aaa772c5",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/experiments/dnssec_key_challenges.py": "69095389589146e6030ba846ce4861102c510ed608d93d23a7211d5cd618303d",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/source_bundle/DNSSEC_Paper_Handoff_20261013/code/v2_reference/methods/release_transaction.py": "63317fe59e7f49a4a65817fca2edee426cd3ed6ff68c8a30e0a57418651d8ca3",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/source_bundle/DNSSEC_Paper_Handoff_20261013/code/v2_reference/methods/verifiable_release_v2.py": "280519c4e5a212b2afb614ea9019648b3cf0ef0b7a6888d4c6b2037d091a5329",
+    "/mnt/d/\u8865\u5145\u5b9e\u9a8c/VR_JISA_supplement/lab/experiments/summarize_paired_overhead_20261114.py": "ad8065a8c500afc63bad5e071e71d63b0d3f0590638127350419a4d5ed065325"
+  },
+  "limits": "Fixed candidate and keys reused across sequential trials on one WSL2 host. Timing excludes candidate generation, key setup, server startup, live parent/resolver, real networking, and hardware HSM. Baseline policy is weaker than VR; not an equal-security performance comparison."
+}

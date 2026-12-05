@@ -1,0 +1,10 @@
+{
+  "scope": "single WSL2 host; two software signers; signed local parent fixture; no live parent or resolver; local state store followed by sequential two Knot authorities; process startup and fixture/key provisioning excluded; baseline is DNSSEC verification, not equivalent VR safety policy; state-store commit accepts previously checked result",
+  "pairs": 20,
+  "order_seed": 20261113,
+  "candidate_sha256": {
+    "A": "b74f042912fd2810f3b96fa33ac89c7361333edb7040cd9a6ab8b4c678c09433",
+    "B": "1859c42c2361d463c4550bbec47faebecf56a89787fc5ee7ebd703a5dc6d1efa"
+  },
+  "parent_sha256": "05fac3a8573034aa9234d02c0bb3778d2482811f183d5535e3d5d72e65a73a45"
+}

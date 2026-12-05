@@ -1,0 +1,66 @@
+{
+  "word_sha256": "f1e185d78c7af26d9570ac93f6475cd08b78fa58195c7cdeebf61c8dda216d93",
+  "scope": "Table 9 reconstructed from saved authority snapshots and resolver responses; AD and NOERROR checked; not independent live replay",
+  "trials": [
+    {
+      "trial": "f8_repeat_20261028_01",
+      "values": [
+        "01",
+        ".91 / .90",
+        ".90",
+        ".91",
+        ".90"
+      ],
+      "matches": true,
+      "source_sha256": {
+        "mixed_a_resolver.json": "25f5fe6aa2ba51b715d172953e5a400a847f681ade095be2d5ee97b4b82a09ea",
+        "recovery\\failure_observation.json": "939eb5e1ca33e6fda1a57260b5dd09311b8e41be034711f72eab8adaa58113a7"
+      }
+    },
+    {
+      "trial": "f8_repeat_20261028_02",
+      "values": [
+        "02",
+        ".92 / .91",
+        ".91",
+        ".92",
+        ".91"
+      ],
+      "matches": true,
+      "source_sha256": {
+        "mixed_a_resolver.json": "04b618b140e3dad441927773865b731db259d4ad7cefcaee642add537f32222d",
+        "recovery\\failure_observation.json": "0fb93dc09bfab79a3f9ab7157bd6090afa4bf87a27cf5ea4e6dbc54a91e2f8a5"
+      }
+    },
+    {
+      "trial": "f8_repeat_20261028_03",
+      "values": [
+        "03",
+        ".93 / .92",
+        ".92",
+        ".93",
+        ".92"
+      ],
+      "matches": true,
+      "source_sha256": {
+        "mixed_a_resolver.json": "a8d3fff7d71498ff80d7900df79217a7e805f233211c5e4f0de25a39b333c549",
+        "recovery\\failure_observation.json": "bcd414367a831417969495c1ad012a3f4a3261e650ee9c5971001799f7ca1a8d"
+      }
+    },
+    {
+      "trial": "f8_repeat_20261028_04",
+      "values": [
+        "04",
+        ".94 / .93",
+        ".93",
+        ".94",
+        ".93"
+      ],
+      "matches": true,
+      "source_sha256": {
+        "mixed_a_resolver.json": "ba19acd88c652e07fda81c5c7008c4bdbe993193569f57ac577d88e87ffa02e0",
+        "recovery\\failure_observation.json": "88faf78e2994a4e195a704615e0b293985ab76ba5b23674082506e77b6f148de"
+      }
+    }
+  ]
+}
