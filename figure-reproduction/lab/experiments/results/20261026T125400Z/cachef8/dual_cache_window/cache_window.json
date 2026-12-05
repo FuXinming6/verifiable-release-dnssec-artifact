@@ -1,0 +1,1929 @@
+{
+  "evidence_class": "live_dual_ds_cached_old_only_transition_window",
+  "is_paper_experiment_result": true,
+  "scope_warning": "This uses two Unbound validators and two Knot authorities in one WSL2 lab. It measures DNS cache behavior for this configured TTL and does not establish Internet-wide propagation or automated VR publication.",
+  "run_id": "20261026T125400Z",
+  "state_id": "cachef8",
+  "recorded_at_utc": "2026-10-26T12:56:07.681709+00:00",
+  "precondition_old_only_warm_queries": {
+    "A": {
+      "child": {
+        "rcode": "NOERROR",
+        "ad": true,
+        "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+        "ds_ttl_seconds": null,
+        "ds_records": [],
+        "raw_returncode": 0,
+        "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 23921\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t291\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t291\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+      },
+      "ds": {
+        "rcode": "NOERROR",
+        "ad": true,
+        "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+        "ds_ttl_seconds": 291,
+        "ds_records": [
+          "ms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+        ],
+        "raw_returncode": 0,
+        "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 64127\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t291\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+      }
+    },
+    "B": {
+      "child": {
+        "rcode": "SERVFAIL",
+        "ad": false,
+        "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+        "ds_ttl_seconds": null,
+        "ds_records": [],
+        "raw_returncode": 0,
+        "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 38168\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+      },
+      "ds": {
+        "rcode": "NOERROR",
+        "ad": true,
+        "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+        "ds_ttl_seconds": 291,
+        "ds_records": [
+          "ms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+        ],
+        "raw_returncode": 0,
+        "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 53639\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t291\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+      }
+    }
+  },
+  "transition_command_stdout": "sock set to /run/opendnssec/engine.sock\nZone lab.test config being updated.\nsock set to /run/opendnssec/engine.sock\nZone lab.test scheduled for immediate re-sign.\nsock set to /run/opendnssec/engine.sock\nAll tasks scheduled immediately.\n{\n  \"evidence_class\": \"live_parent_ds_stage\",\n  \"is_paper_experiment_result\": false,\n  \"recorded_at_utc\": \"2026-10-26T12:56:07.653140+00:00\",\n  \"stage\": \"dual\",\n  \"previous_stage\": \"old-only\",\n  \"parent_zone\": \"lab.test.\",\n  \"child_zone\": \"ms.lab.test.\",\n  \"input_soa_serial\": 2026102620,\n  \"published_soa_serial\": 2026102621,\n  \"old_signer_ds\": \"ms.lab.test. IN DS 54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\",\n  \"new_signer_ds\": \"ms.lab.test. IN DS 59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\",\n  \"published_child_ds_records\": [\n    \"ms.lab.test. IN DS 54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\",\n    \"ms.lab.test. IN DS 59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\"\n  ],\n  \"published_ds_count\": 2,\n  \"parent_dnssec\": \"dnssec-verify passed\",\n  \"parent_zone_sha256\": \"fe9cf588b285505179e998806d433b01808f600582c8d135347662c97eb2d3f8\"\n}\nOK\nOK\nPublished dual DS stage in lab.test. (serial 2026102621). Restart the isolated multi-signer resolvers to clear cache before querying.\n",
+  "configured_max_seconds": 360,
+  "sample_interval_seconds": 10,
+  "first_valid_ad_seconds_after_transition": {
+    "A": 0.0,
+    "B": 360.338
+  },
+  "sample_count": 37,
+  "all_resolvers_recovered": true,
+  "samples": [
+    {
+      "elapsed_seconds": 0.0,
+      "observed_at_utc": "2026-10-26T12:56:07.681793+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 35218\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t291\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t291\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 291,
+            "ds_records": [
+              "ms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 57276\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t291\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 36330\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.3 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 291,
+            "ds_records": [
+              "ms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 12606\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t291\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t291\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 10.008,
+      "observed_at_utc": "2026-10-26T12:56:17.689905+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 34564\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t281\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t281\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 281,
+            "ds_records": [
+              "ms.lab.test.        \t281\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 61404\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t281\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t281\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 18271\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 281,
+            "ds_records": [
+              "ms.lab.test.        \t281\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 21118\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t281\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t281\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 20.016,
+      "observed_at_utc": "2026-10-26T12:56:27.698071+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 53981\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t271\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t271\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 271,
+            "ds_records": [
+              "ms.lab.test.        \t271\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 54214\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t271\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t271\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 55315\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 271,
+            "ds_records": [
+              "ms.lab.test.        \t271\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 5629\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t271\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t271\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 30.026,
+      "observed_at_utc": "2026-10-26T12:56:37.707402+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 41696\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t261\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t261\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 261,
+            "ds_records": [
+              "ms.lab.test.        \t261\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 32452\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t261\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t261\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 51593\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 261,
+            "ds_records": [
+              "ms.lab.test.        \t261\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 45293\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t261\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t261\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 40.034,
+      "observed_at_utc": "2026-10-26T12:56:47.715741+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 2310\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t251\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t251\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 251,
+            "ds_records": [
+              "ms.lab.test.        \t251\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 51520\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t251\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t251\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 11032\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 251,
+            "ds_records": [
+              "ms.lab.test.        \t251\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 41869\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t251\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t251\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 50.042,
+      "observed_at_utc": "2026-10-26T12:56:57.723818+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 53296\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t241\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t241\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:56:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 241,
+            "ds_records": [
+              "ms.lab.test.        \t241\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 45648\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t241\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t241\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 63004\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:56:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 241,
+            "ds_records": [
+              "ms.lab.test.        \t241\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 44874\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t241\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t241\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:56:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 60.051,
+      "observed_at_utc": "2026-10-26T12:57:07.732420+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 8393\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t231\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t231\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 231,
+            "ds_records": [
+              "ms.lab.test.        \t231\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 28770\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t231\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t231\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 42475\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.5 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 231,
+            "ds_records": [
+              "ms.lab.test.        \t231\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 30000\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t231\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t231\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 70.06,
+      "observed_at_utc": "2026-10-26T12:57:17.742223+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 65389\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t221\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t221\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 221,
+            "ds_records": [
+              "ms.lab.test.        \t221\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 58663\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t221\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t221\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 18470\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 221,
+            "ds_records": [
+              "ms.lab.test.        \t221\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 34092\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t221\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t221\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 80.069,
+      "observed_at_utc": "2026-10-26T12:57:27.751182+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 6258\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t211\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t211\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 211,
+            "ds_records": [
+              "ms.lab.test.        \t211\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 64213\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t211\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t211\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 50504\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 211,
+            "ds_records": [
+              "ms.lab.test.        \t211\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 40203\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t211\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t211\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 90.079,
+      "observed_at_utc": "2026-10-26T12:57:37.761182+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 34994\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t201\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t201\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 201,
+            "ds_records": [
+              "ms.lab.test.        \t201\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 16234\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t201\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t201\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 63773\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.6 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 201,
+            "ds_records": [
+              "ms.lab.test.        \t201\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 61718\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t201\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t201\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 100.089,
+      "observed_at_utc": "2026-10-26T12:57:47.770492+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 2751\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t191\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t191\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 191,
+            "ds_records": [
+              "ms.lab.test.        \t191\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 1551\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t191\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t191\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 63612\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 191,
+            "ds_records": [
+              "ms.lab.test.        \t191\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 30614\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t191\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t191\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 110.098,
+      "observed_at_utc": "2026-10-26T12:57:57.779391+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 41120\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t181\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t181\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:57:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 181,
+            "ds_records": [
+              "ms.lab.test.        \t181\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 16259\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t181\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t181\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 59236\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:57:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 181,
+            "ds_records": [
+              "ms.lab.test.        \t181\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 15194\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t181\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t181\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:57:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 120.107,
+      "observed_at_utc": "2026-10-26T12:58:07.788760+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 22902\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t171\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t171\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:07 CST\n;; From 127.0.0.1@5310(UDP) in 1.5 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 171,
+            "ds_records": [
+              "ms.lab.test.        \t171\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 41942\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t171\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t171\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 5652\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 171,
+            "ds_records": [
+              "ms.lab.test.        \t171\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 42960\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t171\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t171\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 130.117,
+      "observed_at_utc": "2026-10-26T12:58:17.799093+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 36797\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t161\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t161\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 161,
+            "ds_records": [
+              "ms.lab.test.        \t161\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 55082\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t161\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t161\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 25402\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.8 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 161,
+            "ds_records": [
+              "ms.lab.test.        \t161\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 64832\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t161\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t161\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 140.128,
+      "observed_at_utc": "2026-10-26T12:58:27.809869+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 54851\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t151\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t151\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 151,
+            "ds_records": [
+              "ms.lab.test.        \t151\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 16583\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t151\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t151\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 62167\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 151,
+            "ds_records": [
+              "ms.lab.test.        \t151\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 48829\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t151\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t151\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 150.138,
+      "observed_at_utc": "2026-10-26T12:58:37.819433+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 29219\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t141\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t141\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 141,
+            "ds_records": [
+              "ms.lab.test.        \t141\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 7326\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t141\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t141\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 59243\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 141,
+            "ds_records": [
+              "ms.lab.test.        \t141\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 49311\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t141\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t141\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.3 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 160.147,
+      "observed_at_utc": "2026-10-26T12:58:47.829101+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 64189\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t131\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t131\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.3 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 131,
+            "ds_records": [
+              "ms.lab.test.        \t131\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 2405\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t131\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t131\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 58608\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 131,
+            "ds_records": [
+              "ms.lab.test.        \t131\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 39831\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t131\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t131\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 170.156,
+      "observed_at_utc": "2026-10-26T12:58:57.837813+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 23855\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t121\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t121\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:58:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 121,
+            "ds_records": [
+              "ms.lab.test.        \t121\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 39032\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t121\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t121\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 54670\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:58:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 121,
+            "ds_records": [
+              "ms.lab.test.        \t121\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 48535\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t121\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t121\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:58:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 180.165,
+      "observed_at_utc": "2026-10-26T12:59:07.846839+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 34544\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t111\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t111\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.3 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 111,
+            "ds_records": [
+              "ms.lab.test.        \t111\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 16479\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t111\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t111\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 55495\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 111,
+            "ds_records": [
+              "ms.lab.test.        \t111\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 28748\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t111\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t111\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 190.174,
+      "observed_at_utc": "2026-10-26T12:59:17.856033+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 53925\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t101\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t101\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 101,
+            "ds_records": [
+              "ms.lab.test.        \t101\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 55465\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t101\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t101\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 44927\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 101,
+            "ds_records": [
+              "ms.lab.test.        \t101\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 50910\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t101\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t101\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 200.185,
+      "observed_at_utc": "2026-10-26T12:59:27.866542+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 42375\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t91\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t91\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.3 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 91,
+            "ds_records": [
+              "ms.lab.test.        \t91\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 31090\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t91\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t91\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 10351\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.7 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 91,
+            "ds_records": [
+              "ms.lab.test.        \t91\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 60283\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t91\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t91\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 210.194,
+      "observed_at_utc": "2026-10-26T12:59:37.875842+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 60221\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t81\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t81\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 81,
+            "ds_records": [
+              "ms.lab.test.        \t81\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 24553\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t81\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t81\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 46208\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 81,
+            "ds_records": [
+              "ms.lab.test.        \t81\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 17655\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t81\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t81\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 220.205,
+      "observed_at_utc": "2026-10-26T12:59:47.887114+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 2288\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t71\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t71\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 71,
+            "ds_records": [
+              "ms.lab.test.        \t71\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 1628\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t71\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t71\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 14782\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 71,
+            "ds_records": [
+              "ms.lab.test.        \t71\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 57094\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t71\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t71\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 230.214,
+      "observed_at_utc": "2026-10-26T12:59:57.895814+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 33362\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t61\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t61\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 20:59:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 61,
+            "ds_records": [
+              "ms.lab.test.        \t61\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 17818\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t61\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t61\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 60635\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 20:59:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 61,
+            "ds_records": [
+              "ms.lab.test.        \t61\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 44461\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t61\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t61\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 20:59:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 240.222,
+      "observed_at_utc": "2026-10-26T13:00:07.904109+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 23860\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t51\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t51\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 51,
+            "ds_records": [
+              "ms.lab.test.        \t51\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 51088\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t51\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t51\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:07 CST\n;; From 127.0.0.1@5310(UDP) in 1.6 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 56457\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 51,
+            "ds_records": [
+              "ms.lab.test.        \t51\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 34757\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t51\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t51\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 250.233,
+      "observed_at_utc": "2026-10-26T13:00:17.914545+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 59224\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t41\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t41\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 41,
+            "ds_records": [
+              "ms.lab.test.        \t41\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 39444\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t41\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t41\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 47957\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 41,
+            "ds_records": [
+              "ms.lab.test.        \t41\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 62447\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t41\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t41\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.3 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 260.243,
+      "observed_at_utc": "2026-10-26T13:00:27.924929+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 24169\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t31\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t31\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 31,
+            "ds_records": [
+              "ms.lab.test.        \t31\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 38146\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t31\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t31\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 20294\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 31,
+            "ds_records": [
+              "ms.lab.test.        \t31\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 16068\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t31\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t31\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 270.252,
+      "observed_at_utc": "2026-10-26T13:00:37.933627+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 60078\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t21\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t21\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 21,
+            "ds_records": [
+              "ms.lab.test.        \t21\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 4120\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t21\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t21\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 55770\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.7 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 21,
+            "ds_records": [
+              "ms.lab.test.        \t21\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 49553\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t21\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t21\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 280.261,
+      "observed_at_utc": "2026-10-26T13:00:47.942272+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 63099\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t11\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t11\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.3 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 11,
+            "ds_records": [
+              "ms.lab.test.        \t11\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 24725\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t11\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t11\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:47 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 50347\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 11,
+            "ds_records": [
+              "ms.lab.test.        \t11\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 24146\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t11\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t11\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:47 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 290.27,
+      "observed_at_utc": "2026-10-26T13:00:57.951474+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 29118\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t1\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t1\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:00:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 1,
+            "ds_records": [
+              "ms.lab.test.        \t1\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 15967\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t1\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t1\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:57 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 8170\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:00:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 1,
+            "ds_records": [
+              "ms.lab.test.        \t1\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 63741\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t1\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t1\tIN\tRRSIG\tDS 8 3 300 20261102125618 20261026115553 24456 lab.test. bDP5mXWMaTGjJ/OBzax41pG1YhAD4dLPTKBrBDYhCwrUh+1gO7y842akHIouVeurccStRkElcGvOSdpg9g78N05ZQjgiFjtwhPa0aL6vgRipeEZwofwjTQGFSRTgGc4kwm2Z67OTEbuesMqNof+sFtt029LhRwgfsyIkOP8gUumCz0HQ3nJXbnxQ5jQh7z2mzJh42niI4szcuggCeTKty9bmJoZn8X33MAA9UFsV0yzpgo+hK1FUlpXzQXNBchVtDJ7YRHb8wH7yHgeUjoY9dYRaePfwxH1WJBWO6f6od/wzcgTM6/8MKTZ5d7b0Opj5IKzc4na/XktCAdfYlTl8/w==\n\n;; Received 384 B\n;; Time 2026-10-26 21:00:57 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 300.278,
+      "observed_at_utc": "2026-10-26T13:01:07.959463+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 6724\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t300\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t300\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:07 CST\n;; From 127.0.0.1@5310(UDP) in 5.4 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 300,
+            "ds_records": [
+              "ms.lab.test.        \t300\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t300\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 32532\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t300\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t300\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t300\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:07 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 27983\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:07 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 300,
+            "ds_records": [
+              "ms.lab.test.        \t300\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t300\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 11743\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t300\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t300\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t300\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:07 CST\n;; From 127.0.0.1@5313(UDP) in 2.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 310.294,
+      "observed_at_utc": "2026-10-26T13:01:17.975705+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 59696\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t290\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t290\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 290,
+            "ds_records": [
+              "ms.lab.test.        \t290\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t290\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 12873\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t290\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t290\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t290\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:17 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 51524\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 290,
+            "ds_records": [
+              "ms.lab.test.        \t290\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t290\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 27270\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t290\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t290\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t290\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:17 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 320.302,
+      "observed_at_utc": "2026-10-26T13:01:27.984145+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 3215\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t280\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t280\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 280,
+            "ds_records": [
+              "ms.lab.test.        \t280\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t280\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 21994\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t280\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t280\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t280\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:27 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 10118\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 280,
+            "ds_records": [
+              "ms.lab.test.        \t280\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t280\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 17386\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t280\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t280\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t280\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:27 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 330.311,
+      "observed_at_utc": "2026-10-26T13:01:37.993035+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 19391\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t270\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t270\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 270,
+            "ds_records": [
+              "ms.lab.test.        \t270\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t270\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 21880\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t270\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t270\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t270\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:37 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 12183\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 269,
+            "ds_records": [
+              "ms.lab.test.        \t269\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t269\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 54104\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t269\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t269\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t269\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:37 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 340.32,
+      "observed_at_utc": "2026-10-26T13:01:48.001605+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 6100\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t259\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t259\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:48 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 259,
+            "ds_records": [
+              "ms.lab.test.        \t259\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t259\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 33803\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t259\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t259\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t259\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:48 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 50137\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:48 CST\n;; From 127.0.0.1@5313(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 259,
+            "ds_records": [
+              "ms.lab.test.        \t259\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t259\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 6436\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t259\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t259\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t259\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:48 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 350.329,
+      "observed_at_utc": "2026-10-26T13:01:58.010950+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 36044\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t249\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t249\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:01:58 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 249,
+            "ds_records": [
+              "ms.lab.test.        \t249\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t249\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 48067\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t249\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t249\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t249\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:58 CST\n;; From 127.0.0.1@5310(UDP) in 0.1 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "SERVFAIL",
+            "ad": false,
+            "flags": ";; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 6709\n;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; Received 44 B\n;; Time 2026-10-26 21:01:58 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 249,
+            "ds_records": [
+              "ms.lab.test.        \t249\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A",
+              "ms.lab.test.        \t249\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 46975\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t249\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t249\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t249\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:01:58 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 360.338,
+      "observed_at_utc": "2026-10-26T13:02:08.019593+00:00",
+      "resolvers": {
+        "A": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 55471\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t239\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t239\tIN\tRRSIG\tA 8 4 300 20261102125350 20261026115429 40669 ms.lab.test. Jrr17ztE32cDN9IZYuatQ6m3d3y6NHM1zig3XpJhsY2pLetcTqOHndttKCji0BpturKqm6VWmfIpwz9Y7gd/+QjPEPGehFkxyJ2RFstenwF1DwbXnFyZEd/NgZbnZl1VDGyti0M8BWBzIV86SqwT0PDNuojfQ0CLQqC1dhQ4yYzERWYR7B2yNupCCkYH2UVujxh08LqUJ06e522Mx6IMA4WdFxbeG+3qNyCuzH9ij6+xKIn68jHDYdtJ4DlkldrQwT9vbfB/rYLsJA36dqALmjq6KGeWYxlLgZkrdegX+76eAjimW0xAKNn/oj3qqVv1tFR54E4riDE0MDQ+fT5huA==\n\n;; Received 359 B\n;; Time 2026-10-26 21:02:08 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 239,
+            "ds_records": [
+              "ms.lab.test.        \t239\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t239\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 38246\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t239\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t239\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t239\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:02:08 CST\n;; From 127.0.0.1@5310(UDP) in 0.2 ms\n"
+          }
+        },
+        "B": {
+          "child": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": null,
+            "ds_records": [],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 49817\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; www.ms.lab.test.    \t\tIN\tA\n\n;; ANSWER SECTION:\nwww.ms.lab.test.    \t239\tIN\tA\t192.0.2.20\nwww.ms.lab.test.    \t239\tIN\tRRSIG\tA 8 4 300 20261102125522 20261026115433 41124 ms.lab.test. lNKe18VEaqDJLsPvL0LtYOu2y7NCnLHUe/1X4X7SIyIz1X7wHHcX2w+MT6JGsEQ8nv2fXrkpXWKtvIGLgzAa70LG/S9G0Je/++qszhvC5WB4+2bI0H39CXXFJro/Rok2/vhZSedfSHRiSHYjkdMZAIKVrR4zT+E3QW4+iGqqkpAYCE70LUmOw9zVBwELeIhCwBH0ZqN6lfzxCn9T5O0vB9k4qZx1SM1AGc38el6jDSFR1P5uIO+Z/AUjYBYiV/ZX6mgbqGhCZ6ZFM+2iBg9lC0//nb+lRVdQ2A9x5VyDy/eVeeeL6wLZ623dy3sB9XR7VBH/GbSNpZAZ3cj0plYC+A==\n\n;; Received 359 B\n;; Time 2026-10-26 21:02:08 CST\n;; From 127.0.0.1@5313(UDP) in 0.5 ms\n"
+          },
+          "ds": {
+            "rcode": "NOERROR",
+            "ad": true,
+            "flags": ";; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1",
+            "ds_ttl_seconds": 239,
+            "ds_records": [
+              "ms.lab.test.        \t239\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555",
+              "ms.lab.test.        \t239\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A"
+            ],
+            "raw_returncode": 0,
+            "raw": ";; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 1668\n;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 3; AUTHORITY: 0; ADDITIONAL: 1\n\n;; EDNS PSEUDOSECTION:\n;; Version: 0; flags: do; UDP size: 1232 B; ext-rcode: NOERROR\n\n;; QUESTION SECTION:\n;; ms.lab.test.        \t\tIN\tDS\n\n;; ANSWER SECTION:\nms.lab.test.        \t239\tIN\tDS\t54442 8 2 EBFAA4D7CE12E430CEF42486F24651777B3190EAC3EF06C24035F201AED62555\nms.lab.test.        \t239\tIN\tDS\t59410 8 2 121A19123A103EEC0C86F5A165B09C1574E3BFE2EF112BDB859F672FFF58693A\nms.lab.test.        \t239\tIN\tRRSIG\tDS 8 3 300 20261102125558 20261026115607 24456 lab.test. K9LwkkD4cZGFiEyn+0tPZKnXou1MOc7UDBhbQKfajcAdm79ZAIy+L0WBUKk29xmEcUp1GuouhqJ8UEMp+Ls/P0gcrFOWOjMGkGknoISuGKxqiP7fHmwsJhHT3DXmIcVvLhIkwjc9lc/X5jN8gfx3C6E6D4td401uCtfj138dIkTDdyH7KK6TPnyUm0YHVRsvNJS9hgmNXoXeAFNSluIeqZEyGnCcJuZH5naaeQbVIOAmqdBJBfu8MOGC/FEwZhyAO5J5+zhDS1w+t2GnH79p0RSf+4eXDAOBDXVgZgVNFJwN55Wkovrx8a5NthQjXZSq1W0mogO/Rp/54NtpBRhKDQ==\n\n;; Received 432 B\n;; Time 2026-10-26 21:02:08 CST\n;; From 127.0.0.1@5313(UDP) in 0.1 ms\n"
+          }
+        }
+      }
+    }
+  ]
+}
